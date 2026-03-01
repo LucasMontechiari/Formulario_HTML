@@ -1,0 +1,60 @@
+<!DOCTYPE html> <html>
+<head> <meta charset = "utf-8">
+<title>Formulário HTML</title>
+<form action="/pagina-processa-dados-do-form" method="post">
+	<fieldset>
+	<legend> Dados Gerais </legend>
+	<body>
+	<form>
+	<label for = "nome"> Nome: </label>
+	<input type = "text" id = "nome" required>
+	<br>
+	<label for = "email"> Email: </label>
+	<input type = "email" id = "email" required>
+	<br>
+	<label for = "tel"> Telefone: </label>
+	<input type = "telefone" id = "telefone" required>
+	<br>
+	<label for = "nascimento"> Data de nascimento: </label>
+	<input type = "date" id = "nascimento" required>
+	<br>
+	<label for = "cpf"> CPF: </label>
+	<input type = "cpf" minlength = "11" id = "cpf" required>
+	</fieldset>
+	
+	<fieldset>
+	<legend> Endereço </legend>
+	<label for = "tipo_endereco"> Tipo: </label>
+	
+	<select id = "tipo_endereco">
+		<option value = ""> Selecione </option>
+		<option value = ""> Rua </option>
+		<option value = ""> Estrada </option>
+		<option value = ""> Rodovia </option>
+		<option value = ""> Outros </option>
+	</select>
+
+	<label for = "logradouro_endereco"> Logradouro: </label>
+	<input type = "text" id = "logradouro_endereco" required>
+	<br>
+	
+	<label for = "numero_endereco"> Número: </label>
+	<input type = "text" id = "numero_endereco" required>
+	<br>
+	
+	<label for = "complemento_endereco"> Complemento: </label>
+	<input type = "text" id = "complemento_endereco" required>
+	<br>
+	</fieldset>
+	<fieldset>
+	<legend>Fale Conosco</legend>
+	<label for = "mensagem" > Mensagem: </label>
+	<textarea name ="mensagem" cols = "30" rows = "4" ></textarea>
+	<br>
+	</fieldset>
+	<fieldset>
+	<button type = "submit"> Enviar sua mensagem </button>
+	<button type = "reset"> Limpar o formulário </button>
+	</form>
+	</body>
+</html>
